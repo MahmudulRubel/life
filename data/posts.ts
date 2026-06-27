@@ -3,7 +3,7 @@ import path from "path";
 
 import type { Post } from "@/types/post";
 
-const REVIEWS_DIR = path.resolve(process.cwd(), "..", "content", "blog", "reviews");
+const REVIEWS_DIR = path.resolve(process.cwd(), "content", "blog", "reviews");
 const CATEGORY_MAP: Record<string, string> = {
   chatbot: "AI",
   "ai chatbot": "AI",
