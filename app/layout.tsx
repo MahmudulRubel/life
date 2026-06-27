@@ -20,6 +20,14 @@ export const metadata: Metadata = {
   },
   description:
     "Honest SaaS lifetime deal reviews, ratings, and buying guides for founders and creators.",
+  icons: {
+    icon: [
+      { url: "/favicon.ico", type: "image/x-icon" },
+      { url: "/icon.png", sizes: "32x32", type: "image/png" },
+    ],
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+  },
+  manifest: "/site.webmanifest",
   openGraph: {
     siteName: "Lifetime Deals Review",
     title: "Lifetime Deals Review",
@@ -60,8 +68,9 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <head>
         <link rel="icon" href="/favicon.ico" sizes="any" />
-        <link rel="icon" href="/icon.png" type="image/png" sizes="180x180" />
+        <link rel="icon" href="/icon.png" type="image/png" sizes="32x32" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
+        <link rel="manifest" href="/site.webmanifest" />
         <link rel="preconnect" href="https://s3.us-west-2.amazonaws.com" />
         <link rel="preconnect" href="https://appsumo2-cdn.appsumo.com" />
       </head>
