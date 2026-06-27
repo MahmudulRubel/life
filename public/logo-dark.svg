@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#15803d"/>
+      <stop offset="100%" style="stop-color:#166534"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#22c55e" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <!-- Shield shape -->
+  <rect x="10" y="10" width="100" height="100" rx="24" ry="24" fill="url(#bgGrad)" filter="url(#glow)"/>
+  <!-- Dollar sign -->
+  <text x="60" y="78" text-anchor="middle" font-family="'Inter', system-ui, sans-serif" font-weight="800" font-size="52" fill="white">$</text>
+  <!-- Checkmark accent -->
+  <path d="M 78 42 L 90 54 L 106 34" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.9"/>
+</svg>

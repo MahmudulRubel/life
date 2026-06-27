@@ -1,36 +1,109 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Lifetime Deals Review
+
+A full-stack SaaS review blog built with Next.js 14, TypeScript, Tailwind CSS, and MDX.
+
+## Features
+
+- 🏠 **Homepage**: Hero, featured deals, latest reviews, category filter, newsletter section
+- 📝 **Blog**: Full MDX support with table of contents, rating widgets, pros/cons tables
+- 🔖 **Taxonomy**: Category and tag archive pages
+- 🛠️ **Admin Dashboard**: Post management interface (ready for InsForge integration)
+- 🎨 **Design**: Modern SaaS aesthetic with warm green primary color and orange accents
+- 🌙 **Dark Mode**: Full theme support with next-themes
+- 📱 **Responsive**: Mobile-first design
+- 🔍 **SEO**: Dynamic metadata, JSON-LD schema, sitemap, robots.txt
+
+## Tech Stack
+
+- **Framework**: Next.js 14 (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Content**: MDX via next-mdx-remote
+- **Icons**: Lucide React
+- **Theme**: next-themes
+- **Backend** (planned): InsForge for auth, database, and storage
 
 ## Getting Started
 
-First, run the development server:
-
+1. Install dependencies:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Run the development server:
+```bash
+npm run dev
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Project Structure
 
-## Learn More
+```
+app/
+├── layout.tsx              # Root layout with theme provider
+├── page.tsx                # Homepage
+├── globals.css             # Global styles
+├── blog/
+│   ├── page.tsx            # Blog archive
+│   └── [slug]/page.tsx     # Single post with MDX rendering
+├── category/[slug]/        # Category archives
+├── tag/[slug]/             # Tag archives
+├── admin/                  # Admin dashboard
+│   ├── page.tsx            # Post management
+│   └── posts/
+│       ├── new/            # Create new post
+│       └── [id]/edit/      # Edit existing post
+├── sitemap.ts              # Dynamic sitemap
+└── robots.ts               # Robots.txt
 
-To learn more about Next.js, take a look at the following resources:
+components/
+├── home/                   # Homepage sections
+├── blog/                   # Blog components (MDX, TOC, pros/cons)
+├── admin/                  # Admin forms
+├── layout/                 # Header, footer, theme provider
+└── ui/                     # Reusable UI components
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+lib/
+├── posts.ts                # Post helpers and metadata
+├── seo/                    # SEO utilities
+├── insforge/               # InsForge client (placeholder)
+└── utils.ts                # Utility functions
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+data/
+└── mock-posts.ts           # Mock post data (replace with DB later)
 
-## Deploy on Vercel
+types/
+└── post.ts                 # Post interface
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## InsForge Integration (Next Steps)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Sign up for InsForge and create a project
+2. Add environment variables to `.env.local`:
+```env
+NEXT_PUBLIC_INSFORGE_PROJECT_ID=your_project_id
+NEXT_PUBLIC_INSFORGE_URL=https://your-project.insforge.io
+NEXT_PUBLIC_INSFORGE_ANON_KEY=your_anon_key
+```
+
+3. Install InsForge SDK:
+```bash
+npm install @insforge/sdk
+```
+
+4. Replace the placeholder in `lib/insforge/client.ts` with the real SDK
+5. Wire admin routes to InsForge database and storage APIs
+6. Add authentication for protected routes
+
+## Available Scripts
+
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run start` - Start production server
+- `npm run lint` - Run ESLint
+- `npm run typecheck` - Run TypeScript type checking
+
+## License
+
+MIT
