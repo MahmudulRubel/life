@@ -57,7 +57,7 @@ export function middleware(request: NextRequest) {
 
     // ── CORS for API routes ──
     const origin = request.headers.get("origin");
-    const allowedOrigins = ["https://lifetimedealreview.xyz", "http://localhost:3000"];
+    const allowedOrigins = ["https://www.lifetimedealreview.xyz", "https://lifetimedealreview.xyz", "http://localhost:3000"];
     if (origin && allowedOrigins.includes(origin)) {
       response.headers.set("Access-Control-Allow-Origin", origin);
     }
@@ -70,7 +70,7 @@ export function middleware(request: NextRequest) {
 
 export const config = {
   matcher: [
-    // Match all paths except static files and images
-    "/((?!_next/static|_next/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp)$).*)",
+    // Match all paths except static files, images, and SEO-critical files
+    "/((?!_next/static|_next/image|favicon.ico|robots\\.txt|sitemap\\.xml|site\\.webmanifest|.*\\.(?:svg|png|jpg|jpeg|gif|webp)$).*)",
   ],
 };

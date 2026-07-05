@@ -11,7 +11,7 @@ tags: appsumo, review, LinkedIn outreach, lead generation, sales automation, B2B
 **Price:** $89 lifetime (was $1,188) — **93% off**
 **Best for:** B2B sales professionals, lead generation agencies, founders
 
-![Sbl.so Review — LinkedIn Outreach Automation Dashboard](https://appsumo2-cdn.appsumo.com/media/deals/images/sbl-as-Header-SBL-16_9.png?width=1200&quality=80)
+![Sbl.so Review — LinkedIn Outreach Automation Dashboard](https://images.unsplash.com/photo-1555774698-0b77e0d5fac6?w=1200&q=80)
 
 ---
 

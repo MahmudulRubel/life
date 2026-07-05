@@ -1,5 +1,8 @@
+"use client";
+
+import { useState } from "react";
 import Link from "next/link";
-import { ArrowRight, ShieldCheck, Zap } from "lucide-react";
+import { ArrowRight, ShieldCheck, Zap, Lock } from "lucide-react";
 
 import type { DealStatus } from "@/types/post";
 
@@ -10,6 +13,14 @@ interface AffiliateCtaProps {
 
 export function AffiliateCta({ href, dealStatus }: AffiliateCtaProps) {
   const isActive = dealStatus === "active";
+  const [revealed, setRevealed] = useState(false);
+
+  const handleClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    if (isActive && !revealed) {
+      setRevealed(true);
+      // The Link component handles navigation, and target="_blank" opens the new tab.
+    }
+  };
 
   return (
     <div className="relative overflow-hidden rounded-2xl border border-primary/20 bg-gradient-to-br from-primary/5 via-card to-primary/5 p-6 sm:p-8">
@@ -26,7 +37,7 @@ export function AffiliateCta({ href, dealStatus }: AffiliateCtaProps) {
           </h3>
           <p className="max-w-md text-sm leading-relaxed text-foreground/60">
             {isActive
-              ? "Click below to claim your lifetime access before the price goes up. All AppSumo deals come with a 60-day money-back guarantee."
+              ? "Click below to reveal the best price and claim your lifetime access before the cost goes up. All AppSumo deals come with a 60-day money-back guarantee."
               : "This deal may have expired. Check AppSumo for current offers on similar products."}
           </p>
           <div className="flex flex-wrap gap-4 text-xs text-foreground/50">
@@ -40,6 +51,9 @@ export function AffiliateCta({ href, dealStatus }: AffiliateCtaProps) {
         </div>
         <Link
           href={href}
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={handleClick}
           className={`inline-flex h-12 shrink-0 items-center justify-center gap-2 rounded-full px-7 text-sm font-bold shadow-sm transition-all ${
             isActive
               ? "bg-primary text-primary-foreground hover:bg-primary/90 hover:shadow-md"
@@ -47,9 +61,15 @@ export function AffiliateCta({ href, dealStatus }: AffiliateCtaProps) {
           }`}
         >
           {isActive ? (
-            <>
-              Get This Deal <ArrowRight className="h-4 w-4" />
-            </>
+            revealed ? (
+              <>
+                Go to AppSumo <ArrowRight className="h-4 w-4" />
+              </>
+            ) : (
+              <>
+                <Lock className="h-4 w-4" /> Click to Reveal Price
+              </>
+            )
           ) : (
             "View Listing"
           )}

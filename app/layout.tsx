@@ -13,7 +13,7 @@ import { posts } from "@/data/posts";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://lifetimedealreview.xyz"),
+  metadataBase: new URL("https://www.lifetimedealreview.xyz"),
   title: {
     default: "Lifetime Deals Review",
     template: "%s | Lifetime Deals Review",
@@ -24,6 +24,8 @@ export const metadata: Metadata = {
     icon: [
       { url: "/favicon.ico", type: "image/x-icon" },
       { url: "/icon.png", sizes: "32x32", type: "image/png" },
+      { url: "/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icon-512.png", sizes: "512x512", type: "image/png" },
     ],
     apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
   },
@@ -33,12 +35,12 @@ export const metadata: Metadata = {
     title: "Lifetime Deals Review",
     description:
       "Honest SaaS lifetime deal reviews, ratings, and buying guides for founders and creators.",
-    url: "https://lifetimedealreview.xyz",
+    url: "https://www.lifetimedealreview.xyz",
     type: "website",
     locale: "en_US",
     images: [
       {
-        url: "https://lifetimedealreview.xyz/og-image.png",
+        url: "https://www.lifetimedealreview.xyz/og-image.png",
         width: 1200,
         height: 630,
         alt: "Lifetime Deals Review",
@@ -50,10 +52,10 @@ export const metadata: Metadata = {
     title: "Lifetime Deals Review",
     description:
       "Honest SaaS lifetime deal reviews, ratings, and buying guides for founders and creators.",
-    images: ["https://lifetimedealreview.xyz/twitter-image.png"],
+    images: ["https://www.lifetimedealreview.xyz/twitter-image.png"],
   },
   alternates: {
-    languages: { en: "https://lifetimedealreview.xyz" },
+    languages: { en: "https://www.lifetimedealreview.xyz" },
   },
 };
 

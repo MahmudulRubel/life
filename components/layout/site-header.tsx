@@ -89,32 +89,6 @@ export function SiteHeader({ dailyDeal }: { dailyDeal?: DailyDeal }) {
         </nav>
       )}
 
-      {/* Daily featured deal bar */}
-      {dailyDeal && (
-        <div className="border-t border-primary/20 bg-primary/5">
-          <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-2.5 text-sm sm:px-6 lg:px-8">
-            <div className="flex min-w-0 items-center gap-2">
-              <Flame className="h-4 w-4 shrink-0 text-primary" />
-              <span className="shrink-0 font-semibold text-primary">Today&apos;s Deal:</span>
-              <span className="truncate font-medium text-foreground/80">
-                {dailyDeal.title}
-                {dailyDeal.price && (
-                  <span className="ml-2 rounded-full bg-primary/10 px-2 py-0.5 text-xs font-semibold text-primary">
-                    {dailyDeal.price}
-                  </span>
-                )}
-              </span>
-            </div>
-            <Link
-              href={`/blog/${dailyDeal.slug}`}
-              className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-primary px-4 py-1.5 text-sm font-semibold text-primary-foreground transition hover:bg-primary/90 hover:shadow-md"
-            >
-              Get This Deal
-              <ArrowRight className="h-3.5 w-3.5" />
-            </Link>
-          </div>
-        </div>
-      )}
     </header>
   );
 }

@@ -1,6 +1,6 @@
 import type { Post } from "@/types/post";
 
-const BASE_URL = "https://lifetimedealreview.xyz";
+const BASE_URL = "https://www.lifetimedealreview.xyz";
 
 export function buildBreadcrumbSchema(post: Post) {
   return {

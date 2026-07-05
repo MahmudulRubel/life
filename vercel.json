@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "lifetimedealreview.xyz" }],
+      "destination": "https://www.lifetimedealreview.xyz/:path*",
+      "permanent": true
+    }
+  ]
+}

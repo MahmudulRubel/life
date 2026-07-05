@@ -11,7 +11,7 @@ tags: appsumo, review, AI chatbot, customer support, help desk, WhatsApp, lifeti
 **Price:** $69 lifetime (was $360) — **81% off**
 **Best for:** Small businesses, e-commerce stores, support teams
 
-![Charla Hero](https://appsumo2-cdn.appsumo.com/media/deals/images/charla-as-Header-Charla-16_9.png?width=1200&quality=80)
+![Charla Hero](https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=1200&q=80)
 
 ---
 
