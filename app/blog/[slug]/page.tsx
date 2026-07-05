@@ -16,6 +16,8 @@ import { buildBreadcrumbSchema, buildProductSchema } from "@/lib/seo/schemas";
 import { buildPostMetadata, getPostBySlug, getRelatedPosts, getTableOfContents } from "@/lib/posts";
 import { interlinkMap } from "@/data/review-assets";
 import dynamic from "next/dynamic";
+import { ExitIntentPopup } from "@/components/blog/exit-intent-popup";
+import { StickyCtaBar } from "@/components/blog/sticky-cta-bar";
 
 const AppSumoGallery = dynamic(() => import("@/components/blog/appsumo-gallery").then((mod) => mod.AppSumoGallery), {
   ssr: false,
@@ -76,6 +78,15 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }} />
+
+      {/* Conversion Elements */}
+      <ExitIntentPopup affiliateLink={post.affiliateLink} productName={post.title} />
+      <StickyCtaBar 
+        affiliateLink={post.affiliateLink} 
+        productName={post.title} 
+        price={post.price}
+        dealStatus={post.dealStatus} 
+      />
 
       {/* ── Hero area ── */}
       <div className="space-y-6">

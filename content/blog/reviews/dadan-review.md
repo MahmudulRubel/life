@@ -11,7 +11,7 @@ tags: appsumo, review, AI video, interactive video, marketing, video creation, l
 **Price:** $69 lifetime (was $132) — **48% off**
 **Best for:** Marketers, video creators, course platforms, sales teams
 
-![Dadan Hero](https://appsumo2-cdn.appsumo.com/media/deals/images/dadan-main-image_uuid_5577e6d1-34cc-4ca1-a791-e93da7d94c52.png?width=1200&quality=80)
+![Dadan Hero](https://images.unsplash.com/photo-1551434678-e076c223a692?w=1200&q=80)
 
 ---
 

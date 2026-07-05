@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
       disallow: ["/admin", "/api/"],
     },
-    sitemap: "https://lifetimedealreview.xyz/sitemap.xml",
+    sitemap: "https://www.lifetimedealreview.xyz/sitemap.xml",
   };
 }

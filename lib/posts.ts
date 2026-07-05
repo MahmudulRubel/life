@@ -50,7 +50,7 @@ export function buildPostMetadata(post: Post): Metadata {
   const description = post.excerpt;
   const url = `/blog/${post.slug}`;
 
-  const baseUrl = "https://lifetimedealreview.xyz";
+  const baseUrl = "https://www.lifetimedealreview.xyz";
   const fullUrl = `${baseUrl}${url}`;
 
   return {

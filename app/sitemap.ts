@@ -3,7 +3,7 @@ import type { MetadataRoute } from "next";
 import { posts } from "@/data/posts";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://lifetimedealreview.xyz";
+  const baseUrl = "https://www.lifetimedealreview.xyz";
 
   const staticRoutes = [
     { url: baseUrl, lastModified: new Date(), changeFrequency: "weekly" as const, priority: 1.0 },
